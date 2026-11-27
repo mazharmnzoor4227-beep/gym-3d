@@ -1,0 +1,975 @@
+[
+  {
+    "license": {
+      "lane": "mixamo",
+      "license": "Mixamo",
+      "source": "Back Squat",
+      "pack": false
+    },
+    "id": "back_squat",
+    "name": "Barbell Back Squat",
+    "equipment": "Barbell",
+    "difficulty": "Intermediate",
+    "primary": [
+      "Quads",
+      "Glutes"
+    ],
+    "secondary": [
+      "Hamstrings",
+      "Core",
+      "Lower Back"
+    ],
+    "steps": [
+      "Bar across the upper back, feet shoulder-width, toes slightly out.",
+      "Brace, then sit the hips back and down, chest tall.",
+      "Descend until the thighs are at least parallel, knees over toes.",
+      "Drive the floor away and stand tall without leaning forward."
+    ],
+    "glb": "assets/back_squat.glb",
+    "thumb": "assets/back_squat.jpg",
+    "strip": "assets/back_squat.strip.jpg",
+    "sheet": "assets/back_squat.sheet.jpg",
+    "pattern": "squat",
+    "motion": "mocap",
+    "camera": "front",
+    "qa": {
+      "pass": true,
+      "fails": 0,
+      "critical_fails": 0,
+      "report": "assets/back_squat.glb.qa.json"
+    }
+  },
+  {
+    "license": {
+      "lane": "cc0",
+      "license": "CC0-1.0",
+      "source": "Bear crawl",
+      "pack": true
+    },
+    "id": "bear_crawl",
+    "name": "Bear Crawl",
+    "equipment": "None",
+    "difficulty": "Intermediate",
+    "primary": [
+      "Core",
+      "Shoulders"
+    ],
+    "secondary": [
+      "Quads",
+      "Triceps",
+      "Glutes"
+    ],
+    "steps": [
+      "Start on hands and toes, knees hovering an inch off the floor.",
+      "Move the opposite hand and foot forward together.",
+      "Keep the hips low and the back flat throughout.",
+      "Take small steps; the knees never touch the floor."
+    ],
+    "glb": "assets/bear_crawl.glb",
+    "thumb": "assets/bear_crawl.jpg",
+    "strip": "assets/bear_crawl.strip.jpg",
+    "sheet": "assets/bear_crawl.sheet.jpg",
+    "pattern": "crawl",
+    "motion": "mocap",
+    "camera": "side",
+    "qa": {
+      "pass": true,
+      "fails": 5,
+      "critical_fails": 0,
+      "report": "assets/bear_crawl.glb.qa.json"
+    }
+  },
+  {
+    "license": {
+      "lane": "mixamo",
+      "license": "Mixamo",
+      "source": "Bicep Curl",
+      "pack": false
+    },
+    "id": "bicep_curl",
+    "name": "Bicep Curl",
+    "equipment": "Dumbbell",
+    "difficulty": "Beginner",
+    "primary": [
+      "Biceps"
+    ],
+    "secondary": [
+      "Forearms"
+    ],
+    "steps": [
+      "Stand holding dumbbells at the sides, palms forward.",
+      "Curl the weights up, keeping elbows pinned to the ribs.",
+      "Squeeze the biceps at the top.",
+      "Lower under control to full extension."
+    ],
+    "glb": "assets/bicep_curl.glb",
+    "thumb": "assets/bicep_curl.jpg",
+    "strip": "assets/bicep_curl.strip.jpg",
+    "sheet": "assets/bicep_curl.sheet.jpg",
+    "pattern": "curl",
+    "motion": "mocap",
+    "camera": "front",
+    "qa": {
+      "pass": true,
+      "fails": 0,
+      "critical_fails": 0,
+      "report": "assets/bicep_curl.glb.qa.json"
+    }
+  },
+  {
+    "license": {
+      "lane": "mixamo",
+      "license": "Mixamo",
+      "source": "Bicycle Crunch",
+      "pack": false
+    },
+    "id": "bicycle_crunch",
+    "name": "Bicycle Crunch",
+    "equipment": "None",
+    "difficulty": "Beginner",
+    "primary": [
+      "Abs"
+    ],
+    "secondary": [
+      "Core"
+    ],
+    "steps": [
+      "Lie on your back, hands by your temples, legs lifted.",
+      "Drive one knee in while rotating the opposite elbow toward it.",
+      "Extend the other leg straight, hovering above the floor.",
+      "Alternate sides in a smooth pedalling rhythm."
+    ],
+    "glb": "assets/bicycle_crunch.glb",
+    "thumb": "assets/bicycle_crunch.jpg",
+    "strip": "assets/bicycle_crunch.strip.jpg",
+    "sheet": "assets/bicycle_crunch.sheet.jpg",
+    "pattern": "supine_curl",
+    "motion": "mocap",
+    "camera": "front",
+    "qa": {
+      "pass": true,
+      "fails": 2,
+      "critical_fails": 0,
+      "report": "assets/bicycle_crunch.glb.qa.json"
+    }
+  },
+  {
+    "license": {
+      "lane": "mixamo",
+      "license": "Mixamo",
+      "source": "Burpee",
+      "pack": false
+    },
+    "id": "burpee",
+    "name": "Burpee",
+    "equipment": "None",
+    "difficulty": "Intermediate",
+    "primary": [
+      "Quads",
+      "Chest"
+    ],
+    "secondary": [
+      "Core",
+      "Shoulders",
+      "Glutes"
+    ],
+    "steps": [
+      "From standing, squat down and plant both hands on the floor.",
+      "Jump the feet back into a plank and lower the chest to the floor.",
+      "Push up, jump the feet back under the hips.",
+      "Explode up into a jump, arms overhead, and land softly."
+    ],
+    "glb": "assets/burpee.glb",
+    "thumb": "assets/burpee.jpg",
+    "strip": "assets/burpee.strip.jpg",
+    "sheet": "assets/burpee.sheet.jpg",
+    "pattern": "plyometric",
+    "motion": "mocap",
+    "camera": "front",
+    "qa": {
+      "pass": true,
+      "fails": 14,
+      "critical_fails": 0,
+      "report": "assets/burpee.glb.qa.json"
+    }
+  },
+  {
+    "license": {
+      "lane": "mixamo",
+      "license": "Mixamo",
+      "source": "Clean And Jerk",
+      "pack": false
+    },
+    "id": "clean_and_jerk",
+    "name": "Clean and Jerk",
+    "equipment": "Barbell",
+    "difficulty": "Advanced",
+    "primary": [
+      "Quads",
+      "Glutes",
+      "Shoulders"
+    ],
+    "secondary": [
+      "Traps",
+      "Triceps",
+      "Core"
+    ],
+    "steps": [
+      "Pull the bar from the floor and extend the hips.",
+      "Drop under and rack the bar on the front of the shoulders.",
+      "Dip a few inches and drive the bar overhead.",
+      "Split or squat under, lock out, and recover to standing."
+    ],
+    "glb": "assets/clean_and_jerk.glb",
+    "thumb": "assets/clean_and_jerk.jpg",
+    "strip": "assets/clean_and_jerk.strip.jpg",
+    "sheet": "assets/clean_and_jerk.sheet.jpg",
+    "pattern": "olympic",
+    "motion": "mocap",
+    "camera": "side",
+    "qa": {
+      "pass": true,
+      "fails": 6,
+      "critical_fails": 0,
+      "report": "assets/clean_and_jerk.glb.qa.json"
+    }
+  },
+  {
+    "license": {
+      "lane": "mixamo",
+      "license": "Mixamo",
+      "source": "Circle Crunch",
+      "pack": false
+    },
+    "id": "crunch",
+    "name": "Crunch",
+    "equipment": "None",
+    "difficulty": "Beginner",
+    "primary": [
+      "Abs"
+    ],
+    "secondary": [
+      "Core"
+    ],
+    "steps": [
+      "Lie on your back, knees bent, hands by the head.",
+      "Curl the ribcage toward the pelvis, shoulder blades off the floor.",
+      "Exhale at the top; don't pull on the neck.",
+      "Lower slowly."
+    ],
+    "glb": "assets/crunch.glb",
+    "thumb": "assets/crunch.jpg",
+    "strip": "assets/crunch.strip.jpg",
+    "sheet": "assets/crunch.sheet.jpg",
+    "pattern": "supine_curl",
+    "motion": "mocap",
+    "camera": "front",
+    "qa": {
+      "pass": true,
+      "fails": 0,
+      "critical_fails": 0,
+      "report": "assets/crunch.glb.qa.json"
+    }
+  },
+  {
+    "license": {
+      "lane": "mixamo",
+      "license": "Mixamo",
+      "source": "Front Raises",
+      "pack": false
+    },
+    "id": "front_raise",
+    "name": "Front Raise",
+    "equipment": "Dumbbell",
+    "difficulty": "Beginner",
+    "primary": [
+      "Shoulders"
+    ],
+    "secondary": [
+      "Core"
+    ],
+    "steps": [
+      "Hold dumbbells in front of the thighs, palms down.",
+      "Raise straight arms to shoulder height.",
+      "Keep the torso still; no leaning back.",
+      "Lower under control."
+    ],
+    "glb": "assets/front_raise.glb",
+    "thumb": "assets/front_raise.jpg",
+    "strip": "assets/front_raise.strip.jpg",
+    "sheet": "assets/front_raise.sheet.jpg",
+    "pattern": "raise_front",
+    "motion": "mocap",
+    "camera": "front",
+    "qa": {
+      "pass": true,
+      "fails": 0,
+      "critical_fails": 0,
+      "report": "assets/front_raise.glb.qa.json"
+    }
+  },
+  {
+    "license": {
+      "lane": "cc0",
+      "license": "CC0-1.0",
+      "source": "Jog in place",
+      "pack": true
+    },
+    "id": "jog",
+    "name": "Jog in Place",
+    "equipment": "None",
+    "difficulty": "Beginner",
+    "primary": [
+      "Quads",
+      "Calves"
+    ],
+    "secondary": [
+      "Glutes",
+      "Hamstrings",
+      "Core"
+    ],
+    "steps": [
+      "Stand tall, elbows bent at 90\u00b0, shoulders relaxed.",
+      "Lift one foot then the other in a light running rhythm.",
+      "Land on the ball of the foot and let the heel kiss the floor.",
+      "Keep the arms swinging opposite to the legs."
+    ],
+    "glb": "assets/jog.glb",
+    "thumb": "assets/jog.jpg",
+    "strip": "assets/jog.strip.jpg",
+    "sheet": "assets/jog.sheet.jpg",
+    "pattern": "locomotion",
+    "motion": "mocap",
+    "camera": "front",
+    "qa": {
+      "pass": true,
+      "fails": 10,
+      "critical_fails": 0,
+      "report": "assets/jog.glb.qa.json"
+    }
+  },
+  {
+    "license": {
+      "lane": "mixamo",
+      "license": "Mixamo",
+      "source": "Jump Push Up",
+      "pack": false
+    },
+    "id": "jump_push_up",
+    "name": "Plyometric Push-Up",
+    "equipment": "None",
+    "difficulty": "Advanced",
+    "primary": [
+      "Chest",
+      "Triceps"
+    ],
+    "secondary": [
+      "Shoulders",
+      "Core"
+    ],
+    "steps": [
+      "Start in a tight plank, hands under the shoulders.",
+      "Lower the chest to the floor with the elbows at about 45 degrees.",
+      "Drive explosively so the hands leave the floor.",
+      "Land with soft elbows and go straight into the next rep."
+    ],
+    "glb": "assets/jump_push_up.glb",
+    "thumb": "assets/jump_push_up.jpg",
+    "strip": "assets/jump_push_up.strip.jpg",
+    "sheet": "assets/jump_push_up.sheet.jpg",
+    "pattern": "plyometric",
+    "motion": "mocap",
+    "camera": "front",
+    "qa": {
+      "pass": true,
+      "fails": 6,
+      "critical_fails": 0,
+      "report": "assets/jump_push_up.glb.qa.json"
+    }
+  },
+  {
+    "license": {
+      "lane": "cc0",
+      "license": "CC0-1.0",
+      "source": "Jumping jacks",
+      "pack": true
+    },
+    "id": "jumping_jack",
+    "name": "Jumping Jack",
+    "equipment": "None",
+    "difficulty": "Beginner",
+    "primary": [
+      "Shoulders"
+    ],
+    "secondary": [
+      "Calves",
+      "Core"
+    ],
+    "steps": [
+      "Stand tall, arms at the sides.",
+      "Jump the feet wide while sweeping the arms overhead.",
+      "Land softly on the balls of the feet.",
+      "Jump back to the start and repeat rhythmically."
+    ],
+    "glb": "assets/jumping_jack.glb",
+    "thumb": "assets/jumping_jack.jpg",
+    "strip": "assets/jumping_jack.strip.jpg",
+    "sheet": "assets/jumping_jack.sheet.jpg",
+    "pattern": "jumping_jack",
+    "motion": "mocap",
+    "camera": "front",
+    "qa": {
+      "pass": true,
+      "fails": 10,
+      "critical_fails": 0,
+      "report": "assets/jumping_jack.glb.qa.json"
+    }
+  },
+  {
+    "license": {
+      "lane": "mixamo",
+      "license": "Mixamo",
+      "source": "Kettlebell Swing",
+      "pack": false
+    },
+    "id": "kettlebell_swing",
+    "name": "Kettlebell Swing",
+    "equipment": "Kettlebell",
+    "difficulty": "Intermediate",
+    "primary": [
+      "Glutes",
+      "Hamstrings"
+    ],
+    "secondary": [
+      "Lower Back",
+      "Core",
+      "Forearms"
+    ],
+    "steps": [
+      "Hinge at the hips and hike the bell back between the legs.",
+      "Snap the hips forward to float the bell to chest height.",
+      "Keep the arms relaxed; the hips do the work, not the shoulders.",
+      "Let the bell fall and hinge again as it passes the knees."
+    ],
+    "glb": "assets/kettlebell_swing.glb",
+    "thumb": "assets/kettlebell_swing.jpg",
+    "strip": "assets/kettlebell_swing.strip.jpg",
+    "sheet": "assets/kettlebell_swing.sheet.jpg",
+    "pattern": "swing",
+    "motion": "mocap",
+    "camera": "side",
+    "qa": {
+      "pass": true,
+      "fails": 0,
+      "critical_fails": 0,
+      "report": "assets/kettlebell_swing.glb.qa.json"
+    }
+  },
+  {
+    "license": {
+      "lane": "video",
+      "license": "video-demo",
+      "source": "Forward lunge (video capture, demo footage)",
+      "pack": false
+    },
+    "id": "lunge_video",
+    "name": "Forward Lunge (video capture)",
+    "equipment": "None",
+    "difficulty": "Beginner",
+    "primary": [
+      "Quads",
+      "Glutes"
+    ],
+    "secondary": [
+      "Hamstrings",
+      "Calves",
+      "Core"
+    ],
+    "steps": [
+      "Step one leg forward into a split stance.",
+      "Lower straight down until both knees are near 90\u00b0.",
+      "Keep the front knee over the ankle and the torso upright.",
+      "Push off the front heel to return."
+    ],
+    "glb": "assets/lunge_video.glb",
+    "thumb": "assets/lunge_video.jpg",
+    "strip": "assets/lunge_video.strip.jpg",
+    "sheet": "assets/lunge_video.sheet.jpg",
+    "pattern": "lunge",
+    "motion": "mocap",
+    "camera": "side",
+    "qa": {
+      "pass": true,
+      "fails": 4,
+      "critical_fails": 0,
+      "report": "assets/lunge_video.glb.qa.json"
+    }
+  },
+  {
+    "license": {
+      "lane": "mixamo",
+      "license": "Mixamo",
+      "source": "Overhead Squat",
+      "pack": false
+    },
+    "id": "overhead_squat",
+    "name": "Overhead Squat",
+    "equipment": "Barbell",
+    "difficulty": "Advanced",
+    "primary": [
+      "Quads",
+      "Shoulders"
+    ],
+    "secondary": [
+      "Glutes",
+      "Core",
+      "Traps"
+    ],
+    "steps": [
+      "Press the bar overhead with a wide grip, arms locked.",
+      "Squat down while keeping the bar stacked over the mid-foot.",
+      "Keep the chest up and push the bar toward the ceiling throughout.",
+      "Stand up without letting the bar drift forward."
+    ],
+    "glb": "assets/overhead_squat.glb",
+    "thumb": "assets/overhead_squat.jpg",
+    "strip": "assets/overhead_squat.strip.jpg",
+    "sheet": "assets/overhead_squat.sheet.jpg",
+    "pattern": "squat",
+    "motion": "mocap",
+    "camera": "front",
+    "qa": {
+      "pass": true,
+      "fails": 0,
+      "critical_fails": 0,
+      "report": "assets/overhead_squat.glb.qa.json"
+    }
+  },
+  {
+    "license": {
+      "lane": "mixamo",
+      "license": "Mixamo",
+      "source": "Pistol Squat",
+      "pack": false
+    },
+    "id": "pistol_squat",
+    "name": "Pistol Squat",
+    "equipment": "None",
+    "difficulty": "Advanced",
+    "primary": [
+      "Quads",
+      "Glutes"
+    ],
+    "secondary": [
+      "Hamstrings",
+      "Core",
+      "Calves"
+    ],
+    "steps": [
+      "Stand on one leg, the other leg extended in front, arms forward.",
+      "Sit down slowly on the standing leg, keeping the heel planted.",
+      "Go as deep as balance allows without the knee caving in.",
+      "Drive back up through the whole foot."
+    ],
+    "glb": "assets/pistol_squat.glb",
+    "thumb": "assets/pistol_squat.jpg",
+    "strip": "assets/pistol_squat.strip.jpg",
+    "sheet": "assets/pistol_squat.sheet.jpg",
+    "pattern": "squat",
+    "motion": "mocap",
+    "camera": "front",
+    "qa": {
+      "pass": true,
+      "fails": 0,
+      "critical_fails": 0,
+      "report": "assets/pistol_squat.glb.qa.json"
+    }
+  },
+  {
+    "license": {
+      "lane": "mixamo",
+      "license": "Mixamo",
+      "source": "Plank",
+      "pack": false
+    },
+    "id": "plank",
+    "name": "Plank",
+    "equipment": "None",
+    "difficulty": "Beginner",
+    "primary": [
+      "Core"
+    ],
+    "secondary": [
+      "Shoulders"
+    ],
+    "steps": [
+      "Set forearms under the shoulders, legs extended.",
+      "Form a straight line from head to heels.",
+      "Brace the abs and glutes; don't let the hips sag.",
+      "Breathe and hold."
+    ],
+    "glb": "assets/plank.glb",
+    "thumb": "assets/plank.jpg",
+    "strip": "assets/plank.strip.jpg",
+    "sheet": "assets/plank.sheet.jpg",
+    "pattern": "plank",
+    "motion": "mocap",
+    "camera": "front",
+    "qa": {
+      "pass": true,
+      "fails": 0,
+      "critical_fails": 0,
+      "report": "assets/plank.glb.qa.json"
+    }
+  },
+  {
+    "license": {
+      "lane": "cc0",
+      "license": "CC0-1.0",
+      "source": "Push-up",
+      "pack": true
+    },
+    "id": "push_up",
+    "name": "Push-Up",
+    "equipment": "None",
+    "difficulty": "Beginner",
+    "primary": [
+      "Chest"
+    ],
+    "secondary": [
+      "Triceps",
+      "Core"
+    ],
+    "steps": [
+      "Start in a high plank, hands under shoulders.",
+      "Lower the chest to just above the floor, elbows ~45\u00b0 from the body.",
+      "Keep the body rigid from head to heels.",
+      "Press back up to full lockout."
+    ],
+    "glb": "assets/push_up.glb",
+    "thumb": "assets/push_up.jpg",
+    "strip": "assets/push_up.strip.jpg",
+    "sheet": "assets/push_up.sheet.jpg",
+    "pattern": "push_up",
+    "motion": "mocap",
+    "camera": "side",
+    "qa": {
+      "pass": true,
+      "fails": 0,
+      "critical_fails": 0,
+      "report": "assets/push_up.glb.qa.json"
+    }
+  },
+  {
+    "license": {
+      "lane": "cc0",
+      "license": "CC0-1.0",
+      "source": "Run / sprint",
+      "pack": true
+    },
+    "id": "run",
+    "name": "Run (Treadmill Sprint)",
+    "equipment": "None",
+    "difficulty": "Intermediate",
+    "primary": [
+      "Quads",
+      "Glutes"
+    ],
+    "secondary": [
+      "Hamstrings",
+      "Calves",
+      "Core"
+    ],
+    "steps": [
+      "Drive the knees forward and up, torso leaning slightly ahead.",
+      "Push off the ball of the foot with a full hip extension.",
+      "Pump the arms from the shoulders, hands relaxed.",
+      "Keep the cadence high and the footfalls quiet."
+    ],
+    "glb": "assets/run.glb",
+    "thumb": "assets/run.jpg",
+    "strip": "assets/run.strip.jpg",
+    "sheet": "assets/run.sheet.jpg",
+    "pattern": "locomotion",
+    "motion": "mocap",
+    "camera": "front",
+    "qa": {
+      "pass": true,
+      "fails": 10,
+      "critical_fails": 0,
+      "report": "assets/run.glb.qa.json"
+    }
+  },
+  {
+    "license": {
+      "lane": "cc0",
+      "license": "CC0-1.0",
+      "source": "Seated meditation",
+      "pack": true
+    },
+    "id": "seated_meditation",
+    "name": "Seated Meditation (Recovery)",
+    "equipment": "None",
+    "difficulty": "Beginner",
+    "primary": [
+      "Core"
+    ],
+    "secondary": [
+      "Lower Back"
+    ],
+    "steps": [
+      "Sit cross-legged, sit bones grounded, spine long.",
+      "Rest the hands on the knees, shoulders soft.",
+      "Breathe slowly through the nose for four counts in, six counts out.",
+      "Keep the chin level and the gaze soft."
+    ],
+    "glb": "assets/seated_meditation.glb",
+    "thumb": "assets/seated_meditation.jpg",
+    "strip": "assets/seated_meditation.strip.jpg",
+    "sheet": "assets/seated_meditation.sheet.jpg",
+    "pattern": "seated_hold",
+    "motion": "mocap",
+    "camera": "front",
+    "qa": {
+      "pass": true,
+      "fails": 0,
+      "critical_fails": 0,
+      "report": "assets/seated_meditation.glb.qa.json"
+    }
+  },
+  {
+    "license": {
+      "lane": "mixamo",
+      "license": "Mixamo",
+      "source": "Situps",
+      "pack": false
+    },
+    "id": "situp",
+    "name": "Sit-Up",
+    "equipment": "None",
+    "difficulty": "Beginner",
+    "primary": [
+      "Abs"
+    ],
+    "secondary": [
+      "Core"
+    ],
+    "steps": [
+      "Lie on your back, knees bent, feet flat, hands by your temples.",
+      "Brace and curl the torso all the way up to the knees.",
+      "Keep the chin off the chest and avoid pulling on the neck.",
+      "Lower with control, one vertebra at a time."
+    ],
+    "glb": "assets/situp.glb",
+    "thumb": "assets/situp.jpg",
+    "strip": "assets/situp.strip.jpg",
+    "sheet": "assets/situp.sheet.jpg",
+    "pattern": "supine_curl",
+    "motion": "mocap",
+    "camera": "front",
+    "qa": {
+      "pass": true,
+      "fails": 2,
+      "critical_fails": 0,
+      "report": "assets/situp.glb.qa.json"
+    }
+  },
+  {
+    "license": {
+      "lane": "mixamo",
+      "license": "Mixamo",
+      "source": "Snatch",
+      "pack": false
+    },
+    "id": "snatch",
+    "name": "Barbell Snatch",
+    "equipment": "Barbell",
+    "difficulty": "Advanced",
+    "primary": [
+      "Glutes",
+      "Quads",
+      "Traps"
+    ],
+    "secondary": [
+      "Hamstrings",
+      "Shoulders",
+      "Core"
+    ],
+    "steps": [
+      "Wide grip, hips low, chest over the bar.",
+      "Drive with the legs, then extend the hips violently.",
+      "Pull yourself under the bar and receive it overhead in a squat.",
+      "Stand up with the bar locked out overhead."
+    ],
+    "glb": "assets/snatch.glb",
+    "thumb": "assets/snatch.jpg",
+    "strip": "assets/snatch.strip.jpg",
+    "sheet": "assets/snatch.sheet.jpg",
+    "pattern": "olympic",
+    "motion": "mocap",
+    "camera": "side",
+    "qa": {
+      "pass": true,
+      "fails": 1,
+      "critical_fails": 0,
+      "report": "assets/snatch.glb.qa.json"
+    }
+  },
+  {
+    "license": {
+      "lane": "mixamo",
+      "license": "Mixamo",
+      "source": "Air Squat",
+      "pack": false
+    },
+    "id": "squat",
+    "name": "Bodyweight Squat",
+    "equipment": "None",
+    "difficulty": "Beginner",
+    "primary": [
+      "Quads",
+      "Glutes"
+    ],
+    "secondary": [
+      "Hamstrings",
+      "Core"
+    ],
+    "steps": [
+      "Stand with feet shoulder-width apart, toes slightly out, arms forward for balance.",
+      "Sit the hips back and down, chest up, until thighs reach parallel.",
+      "Keep knees tracking over the toes and heels planted.",
+      "Drive through the heels to stand tall."
+    ],
+    "glb": "assets/squat.glb",
+    "thumb": "assets/squat.jpg",
+    "strip": "assets/squat.strip.jpg",
+    "sheet": "assets/squat.sheet.jpg",
+    "pattern": "squat",
+    "motion": "mocap",
+    "camera": "front",
+    "qa": {
+      "pass": true,
+      "fails": 0,
+      "critical_fails": 0,
+      "report": "assets/squat.glb.qa.json"
+    }
+  },
+  {
+    "license": {
+      "lane": "video",
+      "license": "video-demo",
+      "source": "Air squat (video capture, demo footage)",
+      "pack": false
+    },
+    "id": "squat_video",
+    "name": "Air Squat (video capture)",
+    "equipment": "None",
+    "difficulty": "Beginner",
+    "primary": [
+      "Quads",
+      "Glutes"
+    ],
+    "secondary": [
+      "Hamstrings",
+      "Core"
+    ],
+    "steps": [
+      "Stand with feet shoulder-width apart, toes slightly out.",
+      "Sit the hips back and down, chest up, until thighs reach parallel.",
+      "Keep the knees tracking over the toes and the heels planted.",
+      "Drive through the heels to stand tall."
+    ],
+    "glb": "assets/squat_video.glb",
+    "thumb": "assets/squat_video.jpg",
+    "strip": "assets/squat_video.strip.jpg",
+    "sheet": "assets/squat_video.sheet.jpg",
+    "pattern": "squat",
+    "motion": "mocap",
+    "camera": "side",
+    "qa": {
+      "pass": true,
+      "fails": 4,
+      "critical_fails": 0,
+      "report": "assets/squat_video.glb.qa.json"
+    }
+  },
+  {
+    "license": {
+      "lane": "mixamo",
+      "license": "Mixamo",
+      "source": "Sumo High Pull",
+      "pack": false
+    },
+    "id": "sumo_high_pull",
+    "name": "Sumo High Pull",
+    "equipment": "Barbell",
+    "difficulty": "Intermediate",
+    "primary": [
+      "Traps",
+      "Shoulders"
+    ],
+    "secondary": [
+      "Glutes",
+      "Hamstrings",
+      "Quads"
+    ],
+    "steps": [
+      "Wide stance, toes out, narrow grip on the bar.",
+      "Drive the hips forward and pull the elbows high and wide.",
+      "The bar travels close to the body up to chin height.",
+      "Lower under control back to the start."
+    ],
+    "glb": "assets/sumo_high_pull.glb",
+    "thumb": "assets/sumo_high_pull.jpg",
+    "strip": "assets/sumo_high_pull.strip.jpg",
+    "sheet": "assets/sumo_high_pull.sheet.jpg",
+    "pattern": "olympic",
+    "motion": "mocap",
+    "camera": "front",
+    "qa": {
+      "pass": true,
+      "fails": 0,
+      "critical_fails": 0,
+      "report": "assets/sumo_high_pull.glb.qa.json"
+    }
+  },
+  {
+    "license": {
+      "lane": "cc0",
+      "license": "CC0-1.0",
+      "source": "Walk",
+      "pack": true
+    },
+    "id": "walk",
+    "name": "Walk (Treadmill)",
+    "equipment": "None",
+    "difficulty": "Beginner",
+    "primary": [
+      "Calves",
+      "Glutes"
+    ],
+    "secondary": [
+      "Quads",
+      "Hamstrings"
+    ],
+    "steps": [
+      "Stand tall, eyes forward, shoulders back.",
+      "Step heel first and roll through to the toes.",
+      "Swing the arms naturally in opposition to the legs.",
+      "Keep the stride comfortable; the hips stay level."
+    ],
+    "glb": "assets/walk.glb",
+    "thumb": "assets/walk.jpg",
+    "strip": "assets/walk.strip.jpg",
+    "sheet": "assets/walk.sheet.jpg",
+    "pattern": "locomotion",
+    "motion": "mocap",
+    "camera": "front",
+    "qa": {
+      "pass": true,
+      "fails": 2,
+      "critical_fails": 0,
+      "report": "assets/walk.glb.qa.json"
+    }
+  }
+]

@@ -1,0 +1,41 @@
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'com.mazharansari.gym3d'
+    compileSdk 34
+
+    defaultConfig {
+        applicationId 'com.mazharansari.gym3d'
+        minSdk 26
+        targetSdk 34
+        versionCode 1
+        versionName '1.0.0'
+    }
+
+    signingConfigs {
+        release {
+            def ksPath = System.getenv('GYM3D_KEYSTORE')
+            if (ksPath) {
+                storeFile file(ksPath)
+                storePassword System.getenv('GYM3D_KS_PASS')
+                keyAlias System.getenv('GYM3D_KEY_ALIAS')
+                keyPassword System.getenv('GYM3D_KS_PASS')
+            }
+        }
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+            if (System.getenv('GYM3D_KEYSTORE')) {
+                signingConfig signingConfigs.release
+            }
+        }
+    }
+
+    aaptOptions {
+        noCompress 'glb'
+    }
+}

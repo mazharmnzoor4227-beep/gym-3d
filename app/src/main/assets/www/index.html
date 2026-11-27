@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Gym 3D</title>
+<style>
+  :root{--bg:#0b0d10;--panel:#151a20;--line:#232b34;--text:#eef2f6;--dim:#93a1af;--red:#e0342f;--amber:#f28c1b;--accent:#3fa9f5}
+  *{margin:0;box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+  body{background:var(--bg);color:var(--text);font:15px/1.5 Roboto,system-ui,sans-serif;padding-top:env(safe-area-inset-top)}
+  header{padding:18px 18px 12px}
+  header h1{font-size:24px;letter-spacing:.3px}
+  header p{color:var(--dim);font-size:13px;margin-top:2px}
+  #search{width:calc(100% - 36px);margin:6px 18px 14px;background:var(--panel);border:1px solid var(--line);border-radius:12px;color:var(--text);padding:12px 14px;font-size:15px;outline:none}
+  #grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;padding:0 18px 28px}
+  .card{background:var(--panel);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+  .card img{width:100%;aspect-ratio:1;object-fit:cover;display:block;background:#101418}
+  .card .meta{padding:10px 12px}
+  .card h3{font-size:14px;margin-bottom:2px}
+  .card small{color:var(--dim);font-size:12px}
+  .chips{display:flex;flex-wrap:wrap;gap:4px;margin-top:7px}
+  .chip{font-size:10px;padding:2px 7px;border-radius:99px;border:1px solid var(--line);color:var(--dim)}
+  .chip.primary{border-color:var(--red);color:#ff7a7d}
+  .chip.secondary{border-color:var(--amber);color:var(--amber)}
+  #viewer{position:fixed;inset:0;background:#080a0c;display:none;flex-direction:column;z-index:10;padding-top:env(safe-area-inset-top)}
+  #viewer.open{display:flex}
+  #viewer-bar{display:flex;align-items:center;gap:12px;padding:12px 16px;border-bottom:1px solid var(--line)}
+  #viewer-bar h2{font-size:16px;flex:1}
+  #close{background:var(--panel);border:1px solid var(--line);color:var(--text);border-radius:9px;padding:8px 14px;font-size:14px}
+  #canvas-wrap{flex:1;position:relative;min-height:0}
+  #canvas-wrap canvas{display:block}
+  #hint{position:absolute;left:0;right:0;bottom:8px;text-align:center;color:var(--dim);font-size:11px;pointer-events:none}
+  #controls{display:flex;align-items:center;gap:12px;padding:12px 16px;border-top:1px solid var(--line)}
+  #play{width:48px;height:40px;border-radius:9px;border:1px solid var(--line);background:var(--panel);color:var(--text);font-size:16px}
+  #scrub{flex:1;accent-color:var(--accent)}
+  #speed{background:var(--panel);color:var(--text);border:1px solid var(--line);border-radius:8px;padding:7px 8px}
+  #viewer-muscles{padding:10px 16px 0}
+  #viewer-body{display:flex;gap:10px;padding:8px 16px 0}
+  .bodymap{margin:0}.bodymap svg{height:130px;width:auto}
+  .bodymap figcaption{text-align:center;color:var(--dim);font-size:10px;text-transform:uppercase}
+  .silhouette{fill:#1e242b;stroke:var(--line);stroke-width:1.5}
+  .rg{stroke:none}.rg.rest{fill:#2b333c}.rg.primary{fill:var(--red)}.rg.secondary{fill:var(--amber)}
+  #viewer-steps{margin:8px 16px 14px;padding-left:20px;color:var(--dim);font-size:13px;overflow-y:auto}
+  #viewer-steps li{margin-bottom:3px}
+  footer{text-align:center;color:var(--dim);font-size:11px;padding:0 18px 26px}
+</style>
+<script type="importmap">
+{"imports":{"three":"./lib/three.module.js","three/addons/":"./lib/"}}
+</script>
+</head>
+<body>
+<header>
+  <h1>Gym 3D</h1>
+  <p>25 exercises in interactive 3D — tap one to view</p>
+</header>
+<input id="search" type="search" placeholder="Search exercises">
+<div id="grid"></div>
+<footer>3D exercises by OpenGym3D (MIT) · Motion: Mesh2Motion CC0 · Body: MPFB2</footer>
+
+<div id="viewer">
+  <div id="viewer-bar">
+    <h2 id="viewer-title"></h2>
+    <button id="close">Close</button>
+  </div>
+  <div id="canvas-wrap"><div id="hint">Drag to rotate · Pinch to zoom</div></div>
+  <div class="chips" id="viewer-muscles"></div>
+  <div id="viewer-body"></div>
+  <ol id="viewer-steps"></ol>
+  <div id="controls">
+    <button id="play">⏸</button>
+    <input id="scrub" type="range" min="0" max="1000" value="0">
+    <select id="speed">
+      <option value="0.5">0.5×</option>
+      <option value="1" selected>1×</option>
+      <option value="2">2×</option>
+    </select>
+  </div>
+</div>
+<script type="module" src="main.js"></script>
+</body>
+</html>
